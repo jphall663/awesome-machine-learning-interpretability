@@ -20,3 +20,7 @@ Please use the HallResearch.ai Library as the main entry point:
 This repository is preserved for continuity because it was the original home of the project. See the [`archive`](archive) folder. The collection has since been reorganized, expanded, and moved into the HallResearch.ai GitHub organization.
 
 Future updates will be made through the HallResearch.ai Library repositories rather than this legacy repository.
+
+## VeritasGraph
+
+- [VeritasGraph](https://github.com/bibinprathap/VeritasGraph) - Governed, on-prem GraphRAG and knowledge-graph framework with ontology-guided extraction, source provenance, citation-aware governed answers, abstention, answer receipts, MCP tools, and read-only structured-data access. MIT licensed; install the MCP server with `uvx veritasgraph-mcp`. [Documentation](https://bibinprathap.github.io/VeritasGraph/).
